@@ -1,7 +1,7 @@
 # Gera index.html (PT) e en/index.html (EN). Rode: python build.py
 import os
 HERE=os.path.dirname(os.path.abspath(__file__))
-SITE="https://josiasmartins.github.io"
+SITE="https://atlas.tailbfe2de.ts.net:8443/portfolio"
 GH="https://github.com/josiasmartins"
 LI="https://www.linkedin.com/in/josiasmartins/"
 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://josiasmartins.github.io/sitemap.xml
+Sitemap: https://atlas.tailbfe2de.ts.net:8443/portfolio/sitemap.xml
