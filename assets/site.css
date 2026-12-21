@@ -181,3 +181,5 @@ footer.f .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .lock{color:#a1a1a6;font-size:.95rem}
 
 .shotw.tall{max-width:380px;margin:0 auto}
+
+.hire .sent{background:#f5f5f7;border-radius:16px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}.hire .sent p{flex:1 1 100%;margin:0}.hire .sent .pill{text-decoration:none;display:inline-block}.hire .sent .ghost{background:#e8e8ed;color:#1d1d1f}.hire .sent[hidden]{display:none}

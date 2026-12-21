@@ -19,6 +19,18 @@
     if(!ok)return;
     var v=function(n){return f.elements[n].value.trim()};
     var body=v('msg')+'\n\n— '+v('nome')+' <'+v('email')+'>';
-    location.href='mailto:'+f.dataset.to+'?subject='+encodeURIComponent(v('assunto'))+'&body='+encodeURIComponent(body);
+    var to=f.dataset.to,sub=v('assunto'),T=(f.dataset.t||'').split('|'),box=document.getElementById('hire-sent');
+    var gm='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(to)+'&su='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
+    if(box){
+      box.hidden=false;box.textContent='';
+      var p=document.createElement('p');p.appendChild(document.createTextNode((T[0]||'')+' '));
+      var b=document.createElement('b');b.textContent=to;p.appendChild(b);box.appendChild(p);
+      var a=document.createElement('a');a.className='pill';a.href=gm;a.target='_blank';a.rel='noopener';a.textContent=T[1]||'Gmail';box.appendChild(a);
+      var c=document.createElement('button');c.type='button';c.className='pill ghost';c.textContent=T[2]||'Copy';
+      c.addEventListener('click',function(){var txt=to+'\n'+sub+'\n\n'+body;var done=function(){c.textContent=T[3]||'OK'};
+        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){})}else{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(x){}ta.remove()}});
+      box.appendChild(c);
+    }
+    location.href='mailto:'+to+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
   });
 })();

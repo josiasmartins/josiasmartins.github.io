@@ -1,7 +1,7 @@
 # Gera index.html (PT) e en/index.html (EN). Rode: python build.py
 import os
 HERE=os.path.dirname(os.path.abspath(__file__))
-SITE="https://josiasmartins.com"
+SITE="https://josiasmartins.github.io"
 GH="https://github.com/josiasmartins"
 LI="https://www.linkedin.com/in/josiasmartins/"
 
@@ -300,7 +300,7 @@ def render_projects(k):
             vis='<div class="shot"><img src="/assets/shots/%s.webp" alt="Captura de tela de %s" loading="lazy"></div>'%(p['id'],p['n'])
         else: vis=((p['svg']+'<small class="cap">%s</small>'%ILU[k]) if p['svg'] else '')
         tl='<div class="tldr"><b>%s</b> %s</div>'%(SUM[k],TLDR[k][p['id']])
-        rel='%s/%s/releases/latest'%(GH,p['id'] if p['id']!='ultramode' else 'UltraMode')
+        rel='%s/%s/releases/latest'%(GH,{'ultramode':'UltraMode','aurora':'aurora-launcher'}.get(p['id'],p['id']))
         repo=rel.rsplit('/releases',1)[0]
         if p.get('priv'):
             dl='<div class="dl"><a class="pill" href="#%s">%s</a><span class="lock">🔒 %s</span></div>'%(CT[k]['id'],p['btn'],PRIV[k])
@@ -310,7 +310,7 @@ def render_projects(k):
             if p['ver']: dl+='<small class="ver">%s: <b>%s</b> · %s</small>'%(REL[k],p['ver'],p['asset'])
         feats=''.join('<div class="feat2"><h4>%s</h4><p>%s</p></div>'%f for f in p['f'])
         tags=''.join('<li>%s</li>'%c for c in p['chips'])
-        rel='%s/%s/releases/latest'%(GH,p['id'] if p['id']!='ultramode' else 'UltraMode')
+        rel='%s/%s/releases/latest'%(GH,{'ultramode':'UltraMode','aurora':'aurora-launcher'}.get(p['id'],p['id']))
         repo=rel.rsplit('/releases',1)[0]
         out.append(f"""<article class="pj{' rev' if i%2 else ''}" id="{p['id']}">
   <div class="w">
@@ -324,6 +324,8 @@ def render_projects(k):
 </article>""")
     return '\n'.join(out)
 
+SENT={'pt': ('Se o seu programa de e-mail não abriu, envie direto para', 'Abrir no Gmail', 'Copiar mensagem', 'Copiado!'), 'en': ('If your email app did not open, send it straight to', 'Open in Gmail', 'Copy message', 'Copied!')}
+
 def render_contact(k):
     c=CT[k]
     opts=''.join('<option>%s</option>'%o for o in c['opts'])
@@ -332,12 +334,13 @@ def render_contact(k):
     <p class="eyebrow reveal">{c['e']}</p>
     <h2 class="big reveal">{c['t']}</h2>
     <p class="sub reveal">{c['s']}</p>
-    <form class="hire reveal" id="hire-form" data-to="{CONTACT_EMAIL}" novalidate>
+    <form class="hire reveal" id="hire-form" data-to="{CONTACT_EMAIL}" data-t="{'|'.join(SENT[k])}" novalidate>
       <label>{c['name']}<input name="nome" required autocomplete="name"></label>
       <label>{c['email']}<input name="email" type="email" required autocomplete="email"></label>
       <label class="full">{c['subj']}<select name="assunto">{opts}</select></label>
       <label class="full">{c['msg']}<textarea name="msg" rows="5" required></textarea></label>
       <div class="full"><button class="pill" type="submit">{c['send']}</button><small>{c['note']}</small></div>
+      <div class="full sent" id="hire-sent" hidden></div>
     </form>
   </div>
 </section>"""
