@@ -324,7 +324,7 @@ def render_projects(k):
 </article>""")
     return '\n'.join(out)
 
-SENT={'pt': ('Se o seu programa de e-mail não abriu, envie direto para', 'Abrir no Gmail', 'Copiar mensagem', 'Copiado!'), 'en': ('If your email app did not open, send it straight to', 'Open in Gmail', 'Copy message', 'Copied!')}
+SENT={'pt': ('Se o seu programa de e-mail não abriu, envie direto para', 'Abrir no Gmail', 'Copiar mensagem', 'Copiado!', 'Enviando…', 'Mensagem enviada! Obrigado, respondo em breve.', 'Não consegui enviar agora. Envie direto para'), 'en': ('If your email app did not open, send it straight to', 'Open in Gmail', 'Copy message', 'Copied!', 'Sending…', 'Message sent! Thank you, I will reply soon.', 'I could not send it right now. Please email')}
 
 def render_contact(k):
     c=CT[k]
@@ -334,12 +334,12 @@ def render_contact(k):
     <p class="eyebrow reveal">{c['e']}</p>
     <h2 class="big reveal">{c['t']}</h2>
     <p class="sub reveal">{c['s']}</p>
-    <form class="hire reveal" id="hire-form" data-to="{CONTACT_EMAIL}" data-t="{'|'.join(SENT[k])}" novalidate>
+    <form class="hire reveal" id="hire-form" data-to="{CONTACT_EMAIL}" data-api="https://atlas.tailbfe2de.ts.net:8443/contato" data-t="{'|'.join(SENT[k])}" novalidate>
       <label>{c['name']}<input name="nome" required autocomplete="name"></label>
       <label>{c['email']}<input name="email" type="email" required autocomplete="email"></label>
       <label class="full">{c['subj']}<select name="assunto">{opts}</select></label>
       <label class="full">{c['msg']}<textarea name="msg" rows="5" required></textarea></label>
-      <div class="full"><button class="pill" type="submit">{c['send']}</button><small>{c['note']}</small></div>
+      <input name="site" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp"><div class="full"><button class="pill" type="submit">{c['send']}</button><small>{c['note']}</small></div>
       <div class="full sent" id="hire-sent" hidden></div>
     </form>
   </div>

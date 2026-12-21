@@ -202,12 +202,12 @@
     <p class="eyebrow reveal">Hire me</p>
     <h2 class="big reveal">Need a developer?</h2>
     <p class="sub reveal">Tell me what you need: a system, an integration, an app or consulting. I will reply with a timeline and proposal.</p>
-    <form class="hire reveal" id="hire-form" data-to="josiasmartinscaitano@gmail.com" data-t="If your email app did not open, send it straight to|Open in Gmail|Copy message|Copied!" novalidate>
+    <form class="hire reveal" id="hire-form" data-to="josiasmartinscaitano@gmail.com" data-api="https://atlas.tailbfe2de.ts.net:8443/contato" data-t="If your email app did not open, send it straight to|Open in Gmail|Copy message|Copied!|Sending…|Message sent! Thank you, I will reply soon.|I could not send it right now. Please email" novalidate>
       <label>Name<input name="nome" required autocomplete="name"></label>
       <label>Your email<input name="email" type="email" required autocomplete="email"></label>
       <label class="full">Subject<select name="assunto"><option>Full-time role</option><option>Freelance project</option><option>Consulting</option><option>Other</option></select></label>
       <label class="full">Tell me about the project<textarea name="msg" rows="5" required></textarea></label>
-      <div class="full"><button class="pill" type="submit">Send message</button><small>Opens your email app with the message ready.</small></div>
+      <input name="site" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp"><div class="full"><button class="pill" type="submit">Send message</button><small>Opens your email app with the message ready.</small></div>
       <div class="full sent" id="hire-sent" hidden></div>
     </form>
   </div>

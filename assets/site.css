@@ -183,3 +183,4 @@ footer.f .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .shotw.tall{max-width:380px;margin:0 auto}
 
 .hire .sent{background:#f5f5f7;border-radius:16px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}.hire .sent p{flex:1 1 100%;margin:0}.hire .sent .pill{text-decoration:none;display:inline-block}.hire .sent .ghost{background:#e8e8ed;color:#1d1d1f}.hire .sent[hidden]{display:none}
+.hire .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}.hire .sent.ok{background:#e8f8ee;color:#14532d}.hire .sent.err{background:#fff4e5}
