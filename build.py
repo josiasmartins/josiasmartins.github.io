@@ -231,7 +231,7 @@ PROJ={
  dict(id='ventilador-remote',k='Flutter · Android · Infravermelho',n='Ventilador Remote',h='Seu celular vira o controle do ventilador.',
   d='Usa o emissor infravermelho do celular para controlar o ventilador, sem Wi-Fi, Bluetooth ou nuvem. Feito para o Arno Eole Ultra Torre Neo2.',
   f=[('Descobre o seu modelo','Testa o "Ligar" de 128 modelos conhecidos, um por segundo, até o ventilador reagir. A configuração é feita uma vez só.'),('Infravermelho de verdade','Pisca o LED IR a 38 kHz com o mesmo padrão de pulsos do controle original (protocolo NEC).'),('Funciona offline','Sem internet, sem conta e sem nuvem.')],
-  chips=['Dart','Flutter','Kotlin','Infravermelho','NEC'],ver=None,btn='Falar sobre este projeto',asset='',priv=True,svg=''),
+  chips=['Dart','Flutter','Kotlin','Infravermelho','NEC'],ver='v0.1.0',btn='Baixar APK',asset='ventilador-remote-0.1.0.apk',svg=''),
 ],
 'en':[
  dict(id='aurora',k='Rust · egui · Windows',n='Aurora Launcher',h='The game launcher that feels like a console.',
@@ -269,7 +269,7 @@ PROJ={
  dict(id='ventilador-remote',k='Flutter · Android · Infrared',n='Fan Remote',h='Your phone becomes the fan remote.',
   d='Uses the phone infrared emitter to control the fan, with no Wi-Fi, Bluetooth or cloud. Built for the Arno Eole Ultra Torre Neo2.',
   f=[('Finds your model','Tests "Power" from 128 known models, one per second, until the fan reacts. Set up only once.'),('Real infrared','Blinks the IR LED at 38 kHz with the same pulse pattern as the original remote (NEC protocol).'),('Works offline','No internet, no account, no cloud.')],
-  chips=['Dart','Flutter','Kotlin','Infrared','NEC'],ver=None,btn='Talk about this project',asset='',priv=True,svg=''),
+  chips=['Dart','Flutter','Kotlin','Infrared','NEC'],ver='v0.1.0',btn='Download APK',asset='ventilador-remote-0.1.0.apk',svg=''),
 ]}
 TLDR={'pt': {'aurora': 'Launcher de jogos para Windows, controlado só pelo gamepad.', 'zephyr-pad': 'App Android que transforma o celular em controle Xbox via Bluetooth.', 'ultramode': 'Programa que deixa o Windows no máximo desempenho com 1 clique, e desfaz.', 'spacelens': 'Analisador de disco que acha arquivos grandes e duplicados.', 'lumora': 'App Android que reduz a luz azul da tela à noite.', 'sdl2xinput': 'Faz qualquer controle funcionar como Xbox 360 no Windows.'}, 'en': {'aurora': 'Windows game launcher, controlled by gamepad alone.', 'zephyr-pad': 'Android app that turns your phone into a Bluetooth Xbox controller.', 'ultramode': 'Puts Windows in max performance with 1 click, and undoes it.', 'spacelens': 'Disk analyzer that finds large and duplicate files.', 'lumora': 'Android app that cuts screen blue light at night.', 'sdl2xinput': 'Makes any controller work as an Xbox 360 on Windows.'}}
 TLDR['pt'].update({'dark-factory':'Painel local que cria vídeos e gerencia vários canais do YouTube.','smart-tv-remote':'App Android que controla a TV pelo Wi-Fi ou pelo infravermelho.','ventilador-remote':'App Android que controla o ventilador pelo infravermelho do celular.'})
