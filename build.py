@@ -14,7 +14,7 @@ L={
  ogdesc='Front-end, back-end, cloud, Rust e Flutter. Do portal bancário ao launcher de jogos.',
  job='Senior Full Stack Developer e Engenheiro de IA',
  skip='Pular para o conteúdo',
- nav=[('#projetos','Projetos'),('#specs','Tecnologias'),('#experiencia','Experiência'),('#formacao','Formação'),('#github','GitHub')],
+ nav=[('#projetos','Projetos'),('#specs','Tecnologias'),('#ia','IA'),('#experiencia','Experiência'),('#formacao','Formação'),('#github','GitHub')],
  cv='Currículo',
  role='Senior Full Stack Developer · Bradesco · São Paulo',
  tag='Front-end. Back-end. Cloud. <span class="grad">IA.</span>',
@@ -30,12 +30,13 @@ L={
  lumora=('Flutter · Android','Lumora','20:00 → 07:00','Filtro de luz azul com agenda automática e ajuste inteligente ao longo da noite.'),
  sdl=('Python · ViGEmBus','SDL2XInput','Converta qualquer controle em Xbox 360.','PS4, PS5, Switch Pro e genéricos viram controles virtuais, vários ao mesmo tempo.'),
  more='Saiba mais',
- sp_e='Especificações',sp_t='Tecnologias.',sp_s='O que uso no dia a dia, comprovado em projetos reais.',
+ ia_e='Inteligência artificial',ia_t='IA na prática.',ia_s='Do modelo ao produto: o que já construí e estudei com IA.',ia=[('LLMs em produção','No Dark Factory, um cliente de LLM com Claude, Gemini, Groq, OpenRouter e Ollama local: troca de provedor, saída em JSON validada e novas tentativas. Gera ideias, roteiros em atos e análises de mercado.'),('Imagem e voz por IA','Uma imagem gerada por IA para cada cena do vídeo, narração com voz sintética e legendas, tudo montado automaticamente com ffmpeg.'),('Deep Learning','Certificação em Deep Learning para IA com Python e C++, pela Data Science Academy (2025).'),('Dados com Databricks','Notebooks de Spark, DataFrames e Delta Lake no Databricks, e análise de dados com Pandas.'),('Desenvolvimento com IA','Uso o Claude Code para projetar, implementar e testar software, do protótipo ao release.')],sp_e='Especificações',sp_t='Tecnologias.',sp_s='O que uso no dia a dia, comprovado em projetos reais.',
  specs=[('Back-end','<b>Java 11/17</b>, <b>Spring Boot</b>, Spring Security (JWT, OAuth2), <b>Apache Camel</b>, Node.js, TypeScript, C#/.NET'),
   ('Front-end','<b>Angular</b> (10 a 16), React, arquitetura <b>micro frontend</b>, Design System, Jasmine, Jest, Karma'),
   ('Mobile','<b>Flutter/Dart</b>, React Native, Kotlin'),
   ('Cloud e DevOps','<b>Azure</b> (Kubernetes, Cosmos DB, Service Bus, Event Hubs), <b>AWS</b> (DynamoDB, IAM), Terraform, Docker, CloudFormation, Azure DevOps'),
   ('Dados','PostgreSQL, MongoDB, Redis, DynamoDB, Kafka, Databricks/Spark, Pandas'),
+  ('IA','<b>Deep Learning</b> (Python, C++), <b>LLMs</b> (Claude, Gemini, Groq, Ollama), saída estruturada em JSON, imagens e voz por IA, <b>Databricks</b> e Delta Lake, Pandas, desenvolvimento assistido por IA (<b>Claude Code</b>)'),
   ('Sistemas','<b>Rust</b>, Python, PowerShell'),
   ('Qualidade','JUnit, TDD, Selenium, Cucumber/BDD, Design Patterns, Scrum, Kanban, Lean')],
  ex_e='Experiência',ex_t='Onde eu construí.',ex_s='Projetos de clientes são confidenciais; descrevo só o que é público no meu perfil profissional.',
@@ -58,7 +59,7 @@ L={
  ogdesc='Front-end, back-end, cloud, Rust and Flutter. From banking portals to a game launcher.',
  job='Senior Full Stack Developer and AI Engineer',
  skip='Skip to content',
- nav=[('#projects','Projects'),('#specs','Tech'),('#experience','Experience'),('#education','Education'),('#github','GitHub')],
+ nav=[('#projects','Projects'),('#specs','Tech'),('#ia','AI'),('#experience','Experience'),('#education','Education'),('#github','GitHub')],
  cv='Resume',
  role='Senior Full Stack Developer · Bradesco · São Paulo',
  tag='Front-end. Back-end. Cloud. <span class="grad">AI.</span>',
@@ -74,12 +75,13 @@ L={
  lumora=('Flutter · Android','Lumora','8 PM → 7 AM','Blue-light filter with automatic schedule and smart adjustment through the night.'),
  sdl=('Python · ViGEmBus','SDL2XInput','Turn any controller into an Xbox 360.','PS4, PS5, Switch Pro and generic pads become virtual controllers, several at once.'),
  more='Learn more',
- sp_e='Specifications',sp_t='Tech specs.',sp_s='What I use every day, proven in real projects.',
+ ia_e='Artificial intelligence',ia_t='AI in practice.',ia_s='From model to product: what I have built and studied with AI.',ia=[('LLMs in production','In Dark Factory, an LLM client for Claude, Gemini, Groq, OpenRouter and local Ollama: provider fallback, validated JSON output and retries. It generates ideas, scripts in acts and market analysis.'),('AI images and voice','One AI-generated image per video scene, synthetic voice narration and captions, all assembled automatically with ffmpeg.'),('Deep Learning','Deep Learning for AI with Python and C++ certification from Data Science Academy (2025).'),('Data with Databricks','Spark, DataFrames and Delta Lake notebooks on Databricks, and data analysis with Pandas.'),('AI-assisted development','I use Claude Code to design, implement and test software, from prototype to release.')],sp_e='Specifications',sp_t='Tech specs.',sp_s='What I use every day, proven in real projects.',
  specs=[('Back-end','<b>Java 11/17</b>, <b>Spring Boot</b>, Spring Security (JWT, OAuth2), <b>Apache Camel</b>, Node.js, TypeScript, C#/.NET'),
   ('Front-end','<b>Angular</b> (10 to 16), React, <b>micro frontend</b> architecture, Design System, Jasmine, Jest, Karma'),
   ('Mobile','<b>Flutter/Dart</b>, React Native, Kotlin'),
   ('Cloud and DevOps','<b>Azure</b> (Kubernetes, Cosmos DB, Service Bus, Event Hubs), <b>AWS</b> (DynamoDB, IAM), Terraform, Docker, CloudFormation, Azure DevOps'),
   ('Data','PostgreSQL, MongoDB, Redis, DynamoDB, Kafka, Databricks/Spark, Pandas'),
+  ('AI','<b>Deep Learning</b> (Python, C++), <b>LLMs</b> (Claude, Gemini, Groq, Ollama), structured JSON output, AI images and voice, <b>Databricks</b> and Delta Lake, Pandas, AI-assisted development (<b>Claude Code</b>)'),
   ('Systems','<b>Rust</b>, Python, PowerShell'),
   ('Quality','JUnit, TDD, Selenium, Cucumber/BDD, Design Patterns, Scrum, Kanban, Lean')],
  ex_e='Experience',ex_t='Where I built.',ex_s='Client projects are confidential; I describe only what is public on my professional profile.',
@@ -197,7 +199,7 @@ PROJ={
  dict(id='aurora',k='Rust · egui · Windows',n='Aurora Launcher',h='O launcher de jogos que parece um console.',
   d='Você liga o computador e só aperta JOGAR. O Aurora organiza seus jogos de vários consoles em um carrossel de capas, navegável 100% pelo controle, sem mouse e sem teclado.',
   f=[('Navegue com o controle','Xbox, PlayStation e genéricos. Até 8 controles ao mesmo tempo, cada um com seu perfil de jogador.'),('Detecta os emuladores','Switch, PSP, PS2, PS3, Xbox 360, PS5 (experimental), Dolphin e outros. Um emulador por console.'),('Capas automáticas','Baixa as capas, reconhece ISOs pelo conteúdo e guarda tudo em cache. Favoritos, recentes e tempo de jogo.')],
-  chips=['Rust','egui','gilrs','Windows'],ver='v1.4.32',btn='Baixar Aurora',asset='Instalador e versão portátil',svg=svg_aurora()),
+  chips=['Rust','egui','gilrs','Windows'],ver='v1.4.50',btn='Baixar Aurora',asset='Instalador e versão portátil',svg=svg_aurora()),
  dict(id='dark-factory',k='Python · IA generativa · ffmpeg',n='Dark Factory',h='Uma fábrica de vídeos para YouTube, do roteiro ao upload.',
   d='Painel local para operar vários canais do YouTube. Você escolhe o canal e clica em Criar vídeo: o sistema faz roteiro, narração, imagens, edição e envio privado. Também compara seus canais com os melhores do nicho e aponta oportunidades.',
   f=[('Do roteiro ao vídeo pronto','A IA planeja em atos, escreve, revisa, narra com voz expressiva, gera uma imagem por cena e monta tudo com ffmpeg, com legendas grandes, capítulos e arquivo .srt.'),('Compara e diagnostica','Compara cada canal com os maiores do mesmo nicho, mede 20 nichos de oportunidade e dá nota de 0 a 100 com lista de melhorias.'),('Custo mínimo','Prioriza serviços gratuitos (Gemini, Pollinations, edge-tts e a cota gratuita da API do YouTube).')],
@@ -205,7 +207,7 @@ PROJ={
  dict(id='zephyr-pad',k='Flutter · Kotlin · Android',n='Zephyr Pad',h='Seu celular vira um controle Xbox.',
   d='Use o celular Android como controle Bluetooth de baixa latência. No Windows ele é reconhecido como um controle Xbox (XInput), sem instalar nada no PC.',
   f=[('Dois modos','Windows via Bluetooth LE (HID sobre GATT), com driver XInput nativo. Outros aparelhos via Bluetooth clássico, como gamepad HID genérico.'),('Feito para os polegares','Analógicos flutuantes, direcional de 8 direções, gatilhos analógicos sensíveis à pressão e multitoque real.'),('Vibração dos jogos','O jogo manda o comando de vibração do Xbox e o celular vibra. A fila nunca cresce: só o estado mais novo é enviado.')],
-  chips=['Dart','Flutter','Kotlin','Bluetooth LE','MIT'],ver=None,btn='Ver no GitHub',asset='',svg=svg_zephyr()),
+  chips=['Dart','Flutter','Kotlin','Bluetooth LE','MIT'],ver='v1.1.0',btn='Baixar APK',asset='zephyr-pad-1.1.0.apk',svg=svg_zephyr()),
  dict(id='ultramode',k='Rust · PowerShell · Windows',n='UltraMode',h='Um clique para o desempenho máximo.',
   d='Liga um modo de ultra desempenho no Windows: só o essencial fica rodando, para jogos e programas pesados aproveitarem o hardware. Outro clique devolve tudo como estava.',
   f=[('Faz o trabalho pesado','Ativa o plano Ultimate Performance, desliga cerca de 40 serviços não essenciais e fecha apps em segundo plano.'),('100% reversível','Antes de mexer, salva o estado original. Serviços críticos (rede, áudio, vídeo, Defender) nunca são tocados.'),('Antes e depois','Mostra a comparação de RAM, CPU, processos e serviços, para você ver o ganho.')],
@@ -213,7 +215,7 @@ PROJ={
  dict(id='spacelens',k='Rust · egui · Windows',n='SpaceLens',h='Descubra o que está lotando seu disco.',
   d='Um analisador de disco rápido, com interface escura e moderna. Em segundos mostra onde está o espaço, o que está duplicado e o que ninguém abre há anos.',
   f=[('Varredura paralela','Escaneia uma pasta ou todos os discos de uma vez, usando todos os núcleos.'),('Duplicados por conteúdo','Compara tamanho, depois amostras e o arquivo inteiro com hash BLAKE3. Nada de falso positivo.'),('Remoção segura','Arquivos vão para a Lixeira, com confirmação. Nunca apaga direto.')],
-  chips=['Rust','egui','BLAKE3','Testes E2E'],ver='v0.1.0',btn='Baixar SpaceLens',asset='SpaceLens.exe',svg=svg_space()),
+  chips=['Rust','egui','BLAKE3','Testes E2E'],ver='v0.2.0',btn='Baixar SpaceLens',asset='SpaceLens.exe',svg=svg_space()),
  dict(id='lumora',k='Flutter · Android',n='Lumora',h='Noites mais confortáveis para os olhos.',
   d='Um filtro de luz azul simples e bonito. Cobre a tela inteira com um tom âmbar, acima de qualquer app, e acompanha a noite sozinho.',
   f=[('Dois controles','Redução de luz azul e escurecimento, com ajuste ao vivo enquanto você arrasta. Cenas prontas: entardecer, leitura e madrugada.'),('Agenda inteligente','Liga e desliga sozinho, mesmo com o app fechado ou após reiniciar. A intensidade sobe e desce ao longo da noite.'),('Pausa rápida','Pelo notificação, pausa por 2 minutos para telas do sistema que não aceitam toque com overlay.')],
@@ -235,7 +237,7 @@ PROJ={
  dict(id='aurora',k='Rust · egui · Windows',n='Aurora Launcher',h='The game launcher that feels like a console.',
   d='You turn on the PC and just press PLAY. Aurora organizes games from many consoles in a cover carousel, fully navigable by gamepad, no mouse or keyboard needed.',
   f=[('Navigate by gamepad','Xbox, PlayStation and generic pads. Up to 8 controllers at once, each with its own player profile.'),('Detects emulators','Switch, PSP, PS2, PS3, Xbox 360, PS5 (experimental), Dolphin and more. One emulator per console.'),('Automatic cover art','Downloads covers, identifies ISOs by their contents and caches everything. Favorites, recents and play time.')],
-  chips=['Rust','egui','gilrs','Windows'],ver='v1.4.32',btn='Download Aurora',asset='Installer and portable build',svg=svg_aurora()),
+  chips=['Rust','egui','gilrs','Windows'],ver='v1.4.50',btn='Download Aurora',asset='Installer and portable build',svg=svg_aurora()),
  dict(id='dark-factory',k='Python · Generative AI · ffmpeg',n='Dark Factory',h='A video factory for YouTube, from script to upload.',
   d='A local panel to run several YouTube channels. Pick a channel and click Create video: the system writes the script, narrates, generates images, edits and uploads privately. It also benchmarks your channels against the best in each niche and points out opportunities.',
   f=[('From script to finished video','AI plans in acts, writes, reviews, narrates with an expressive voice, generates one image per scene and assembles everything with ffmpeg, with large captions, chapters and an .srt file.'),('Benchmarks and diagnoses','Compares each channel with the biggest in the same niche, measures 20 opportunity niches and gives a 0–100 score with an action list.'),('Minimal cost','Prioritizes free services (Gemini, Pollinations, edge-tts and the free YouTube API quota).')],
@@ -243,7 +245,7 @@ PROJ={
  dict(id='zephyr-pad',k='Flutter · Kotlin · Android',n='Zephyr Pad',h='Your phone becomes an Xbox controller.',
   d='Use an Android phone as a low-latency Bluetooth gamepad. On Windows it is recognized as an Xbox (XInput) controller, with nothing to install on the PC.',
   f=[('Two modes','Windows over Bluetooth LE (HID over GATT) with the native XInput driver. Other devices over classic Bluetooth, as a generic HID gamepad.'),('Built for thumbs','Floating analog sticks, 8-way d-pad, pressure-sensitive analog triggers and real multitouch.'),('Game rumble','The game sends the Xbox rumble command and the phone vibrates. The queue never grows: only the newest state is sent.')],
-  chips=['Dart','Flutter','Kotlin','Bluetooth LE','MIT'],ver=None,btn='View on GitHub',asset='',svg=svg_zephyr()),
+  chips=['Dart','Flutter','Kotlin','Bluetooth LE','MIT'],ver='v1.1.0',btn='Download APK',asset='zephyr-pad-1.1.0.apk',svg=svg_zephyr()),
  dict(id='ultramode',k='Rust · PowerShell · Windows',n='UltraMode',h='One click for maximum performance.',
   d='Switches Windows to an ultra performance mode: only essentials keep running, so games and heavy apps get the most from the hardware. Another click puts everything back.',
   f=[('Does the heavy lifting','Enables the Ultimate Performance plan, stops about 40 non-essential services and closes background apps.'),('Fully reversible','Saves the original state first. Critical services (network, audio, video, Defender) are never touched.'),('Before and after','Shows a RAM, CPU, process and service comparison so you can see the gain.')],
@@ -251,7 +253,7 @@ PROJ={
  dict(id='spacelens',k='Rust · egui · Windows',n='SpaceLens',h='Find out what is filling your disk.',
   d='A fast disk analyzer with a modern dark interface. In seconds it shows where the space went, what is duplicated and what nobody has opened in years.',
   f=[('Parallel scan','Scans one folder or all drives at once, using every core.'),('Duplicates by content','Compares size, then samples and the whole file with a BLAKE3 hash. No false positives.'),('Safe removal','Files go to the Recycle Bin after confirmation. Never deletes directly.')],
-  chips=['Rust','egui','BLAKE3','E2E tests'],ver='v0.1.0',btn='Download SpaceLens',asset='SpaceLens.exe',svg=svg_space()),
+  chips=['Rust','egui','BLAKE3','E2E tests'],ver='v0.2.0',btn='Download SpaceLens',asset='SpaceLens.exe',svg=svg_space()),
  dict(id='lumora',k='Flutter · Android',n='Lumora',h='Nights that are easier on the eyes.',
   d='A simple, beautiful blue-light filter. It covers the whole screen with a warm amber tone, above any app, and follows the night on its own.',
   f=[('Two controls','Blue-light reduction and dimming, applied live as you drag. Ready scenes: dusk, reading and late night.'),('Smart schedule','Turns on and off by itself, even with the app closed or after a reboot. Strength rises and eases through the night.'),('Quick pause','From the notification, pause for 2 minutes for system screens that refuse touches under an overlay.')],
@@ -353,6 +355,7 @@ def page(k):
     stats=''.join('<div><b class="grad">%s</b><span>%s</span></div>'%s for s in d['stats'])
     a=d['aurora'];z=d['zephyr'];u=d['ultra'];sp=d['space'];lu=d['lumora'];sd=d['sdl']
     def tags(*t): return '<ul class="tags">'+''.join('<li>%s</li>'%x for x in t)+'</ul>'
+    ia_cards=''.join('<div class="feat2"><h4>%s</h4><p>%s</p></div>'%c for c in d['ia'])
     specs=''.join('<div class="spec"><dt>%s</dt><dd>%s</dd></div>'%s for s in d['specs'])
     jobs=''.join('<article class="job reveal"><time>%s</time><div><h3>%s</h3><div class="co">%s</div>%s%s</div></article>'%(j[0],j[1],j[2],j[3],tags(*j[4])) for j in d['jobs'])
     edu=''.join('<div class="row2"><b>%s</b><span>%s</span></div>'%e for e in d['edu'])
@@ -442,6 +445,15 @@ def page(k):
     <h2 class="big reveal">{d['sp_t']}</h2>
     <p class="sub reveal">{d['sp_s']}</p>
     <dl class="specs reveal">{specs}</dl>
+  </div>
+</section>
+
+<section id="ia">
+  <div class="w">
+    <p class="eyebrow reveal">{d['ia_e']}</p>
+    <h2 class="big reveal">{d['ia_t']}</h2>
+    <p class="sub reveal">{d['ia_s']}</p>
+    <div class="feats reveal">{ia_cards}</div>
   </div>
 </section>
 
