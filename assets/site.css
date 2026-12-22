@@ -194,3 +194,9 @@ section#ia{border-top:1px solid #1d1d1f}
 .hirep{background:#30d158;color:#04210d}
 @media(max-width:640px){.cvp{display:none}}
 @media(prefers-reduced-motion:reduce){.avail i{animation:none}}
+
+.pill.go{background:#30d158;color:#04210d;font-weight:600;box-shadow:0 8px 30px rgba(48,209,88,.28)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;background:#30d158;color:#04210d;font-weight:700;padding:14px 22px;border-radius:980px;box-shadow:0 10px 34px rgba(0,0,0,.5);text-decoration:none;transition:transform .2s,opacity .25s}
+.fab:hover{transform:translateY(-2px)}
+.fab[hidden]{display:none}
+.fab.off{opacity:0;pointer-events:none}

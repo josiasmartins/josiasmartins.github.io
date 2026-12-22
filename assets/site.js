@@ -57,3 +57,11 @@
       .catch(function(){});
   });
 })();
+
+(function(){var f=document.getElementById('fab');if(!f)return;var h=document.getElementById('top'),t=document.querySelector(f.getAttribute('href')),show=false,over=false;
+function up(){f.hidden=false;f.classList.toggle('off',!show||over)}
+if(window.IntersectionObserver){
+ new IntersectionObserver(function(e){show=!e[0].isIntersecting;up()}).observe(h);
+ if(t)new IntersectionObserver(function(e){over=e[0].isIntersecting;up()}).observe(t);
+}else{f.hidden=false}
+})();

@@ -17,7 +17,7 @@ L={
  nav=[('#projetos','Projetos'),('#specs','Tecnologias'),('#ia','IA'),('#experiencia','Experiência'),('#formacao','Formação'),('#github','GitHub')],
  cv='Currículo',
  role='Senior Full Stack Developer · Bradesco · São Paulo',
- tag='Do protótipo à produção: Java, Cloud e <span class="grad">IA.</span>',avail='Aberto a vagas remotas internacionais (USD)',hirebtn='Contratar',cv2='English resume',cv2_href='/en/resume.html',
+ tag='Do protótipo à produção: Java, Cloud e <span class="grad">IA.</span>',avail='Aberto a vagas remotas internacionais (USD)',hirebtn='Contratar',prop='Enviar proposta',cv2='English resume',cv2_href='/en/resume.html',
  lead='Mais de 5 anos construindo plataformas financeiras de ponta a ponta e aplicativos próprios em Rust e Flutter. Do conceito ao deploy.',
  cta1='Ver projetos',cta2='Baixar currículo',
  st_t='Números que importam.',st_s='Experiência real em produção e código aberto para provar.',
@@ -62,7 +62,7 @@ L={
  nav=[('#projects','Projects'),('#specs','Tech'),('#ia','AI'),('#experience','Experience'),('#education','Education'),('#github','GitHub')],
  cv='Resume',
  role='Senior Full Stack Developer · Bradesco · São Paulo',
- tag='From prototype to production: Java, Cloud and <span class="grad">AI.</span>',avail='Open to international remote roles (USD)',hirebtn='Hire me',cv2='',cv2_href='',
+ tag='From prototype to production: Java, Cloud and <span class="grad">AI.</span>',avail='Open to international remote roles (USD)',hirebtn='Hire me',prop='Send a proposal',cv2='',cv2_href='',
  lead='5+ years building financial platforms end to end, plus my own apps in Rust and Flutter. From concept to deploy.',
  cta1='See projects',cta2='Download resume',
  st_t='Numbers that matter.',st_s='Real production experience and open source to prove it.',
@@ -418,7 +418,7 @@ def page(k):
     <h1 class="reveal">Josias <span class="grad">Martins</span></h1>
     <p class="tag reveal">{d['tag']}</p>
     <p class="lead reveal">{d['lead']}</p>
-    <div class="ctas reveal"><a class="pill" href="#{ids[0]}">{d['cta1']}</a><a class="lnk" href="{d['resume']}">{d['cta2']}</a>{('<a class="lnk" href="'+d['cv2_href']+'">'+d['cv2']+'</a>') if d['cv2'] else ''}</div>
+    <div class="ctas reveal"><a class="pill go" href="#{CT[k]['id']}">{d['prop']}</a><a class="lnk" href="#{ids[0]}">{d['cta1']}</a><a class="lnk" href="{d['resume']}">{d['cta2']}</a>{('<a class="lnk" href="'+d['cv2_href']+'">'+d['cv2']+'</a>') if d['cv2'] else ''}</div>
   </div>
 </header>
 
@@ -496,6 +496,7 @@ def page(k):
   </div>
 </section>
 </main>
+<a class="fab" id="fab" href="#{CT[k]['id']}" hidden>{d['prop']}</a>
 <footer class="f"><div class="w"><span>© <span id="year">2026</span> Josias Martins Caitano</span><span>{d['foot']}</span></div></footer>
 </body>
 </html>
