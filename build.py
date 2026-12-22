@@ -279,9 +279,9 @@ SUM={'pt':'Em resumo','en':'In short'}
 PRIV={'pt':'Repositório privado · demonstração sob consulta','en':'Private repository · demo on request'}
 REL={'pt':'Última versão','en':'Latest release'}
 CT={'pt':dict(id='contratar',nav='Contratar',e='Contratar',t='Precisa de um desenvolvedor?',s='Conte o que você precisa: sistema, integração, app ou consultoria. Respondo com prazo e proposta.',
-  name='Nome',email='Seu e-mail',subj='Assunto',msg='Conte sobre o projeto',opts=['Contratação (CLT/PJ)','Projeto freelance','Consultoria','Outro'],send='Enviar mensagem',note='Abre seu aplicativo de e-mail com a mensagem pronta.'),
+  name='Nome',email='Seu e-mail',subj='Assunto',msg='Conte sobre o projeto',opts=['Contratação (CLT/PJ)','Projeto freelance','Consultoria','Outro'],send='Enviar mensagem',note='Sua mensagem chega direto para mim. Respondo por e-mail.'),
  'en':dict(id='hire',nav='Hire me',e='Hire me',t='Need a developer?',s='Tell me what you need: a system, an integration, an app or consulting. I will reply with a timeline and proposal.',
-  name='Name',email='Your email',subj='Subject',msg='Tell me about the project',opts=['Full-time role','Freelance project','Consulting','Other'],send='Send message',note='Opens your email app with the message ready.')}
+  name='Name',email='Your email',subj='Subject',msg='Tell me about the project',opts=['Full-time role','Freelance project','Consulting','Other'],send='Send message',note='Your message comes straight to me. I reply by email.')}
 
 def _has(path): return os.path.exists(os.path.join(HERE,path))
 def render_projects(k):
