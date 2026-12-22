@@ -227,7 +227,7 @@ PROJ={
  dict(id='smart-tv-remote',k='Flutter · Android · Wi-Fi e infravermelho',n='Controle TV',h='Controle remoto universal para Smart TVs.',
   d='Controla a TV pelo Wi-Fi (Samsung, LG, Roku e Sony) ou pelo infravermelho do celular (Samsung e LG), mesmo sem rede. Reconecta sozinho quando você volta ao app.',
   f=[('Wi-Fi ou infravermelho','Usa o emissor IR do celular quando não há rede, e Wi-Fi quando há, com mais recursos.'),('Atalhos e voz','Abre YouTube, Netflix e Crunchyroll, digita por voz e tem teclado numérico. Segure setas, volume e canal para repetir.'),('Reconexão automática','Guarda a autorização da TV e reconecta quando o Wi-Fi cai ou a TV liga.')],
-  chips=['Dart','Flutter','Kotlin','Infravermelho','Wi-Fi'],ver=None,btn='Ver no GitHub',asset='',svg=svg_zephyr()),
+  chips=['Dart','Flutter','Kotlin','Infravermelho','Wi-Fi'],ver='v1.0.0',btn='Baixar APK',asset='smart-tv-remote-1.0.0.apk',svg=svg_zephyr()),
  dict(id='ventilador-remote',k='Flutter · Android · Infravermelho',n='Ventilador Remote',h='Seu celular vira o controle do ventilador.',
   d='Usa o emissor infravermelho do celular para controlar o ventilador, sem Wi-Fi, Bluetooth ou nuvem. Feito para o Arno Eole Ultra Torre Neo2.',
   f=[('Descobre o seu modelo','Testa o "Ligar" de 128 modelos conhecidos, um por segundo, até o ventilador reagir. A configuração é feita uma vez só.'),('Infravermelho de verdade','Pisca o LED IR a 38 kHz com o mesmo padrão de pulsos do controle original (protocolo NEC).'),('Funciona offline','Sem internet, sem conta e sem nuvem.')],
@@ -265,7 +265,7 @@ PROJ={
  dict(id='smart-tv-remote',k='Flutter · Android · Wi-Fi e infravermelho',n='TV Remote',h='Universal remote for Smart TVs.',
   d='Controls the TV over Wi-Fi (Samsung, LG, Roku and Sony) or through the phone infrared (Samsung and LG), even without a network. Reconnects on its own when you return to the app.',
   f=[('Wi-Fi or infrared','Uses the phone IR blaster when there is no network, and Wi-Fi when there is, with more features.'),('Shortcuts and voice','Opens YouTube, Netflix and Crunchyroll, types by voice and has a number pad. Hold arrows, volume and channel to repeat.'),('Auto-reconnect','Remembers the TV authorization and reconnects when Wi-Fi drops or the TV turns on.')],
-  chips=['Dart','Flutter','Kotlin','Infrared','Wi-Fi'],ver=None,btn='View on GitHub',asset='',svg=svg_zephyr()),
+  chips=['Dart','Flutter','Kotlin','Infrared','Wi-Fi'],ver='v1.0.0',btn='Download APK',asset='smart-tv-remote-1.0.0.apk',svg=svg_zephyr()),
  dict(id='ventilador-remote',k='Flutter · Android · Infrared',n='Fan Remote',h='Your phone becomes the fan remote.',
   d='Uses the phone infrared emitter to control the fan, with no Wi-Fi, Bluetooth or cloud. Built for the Arno Eole Ultra Torre Neo2.',
   f=[('Finds your model','Tests "Power" from 128 known models, one per second, until the fan reacts. Set up only once.'),('Real infrared','Blinks the IR LED at 38 kHz with the same pulse pattern as the original remote (NEC protocol).'),('Works offline','No internet, no account, no cloud.')],
@@ -314,7 +314,8 @@ def render_projects(k):
         tags=''.join('<li>%s</li>'%c for c in p['chips'])
         rel='%s/%s/releases/latest'%(GH,{'ultramode':'UltraMode','aurora':'aurora-launcher'}.get(p['id'],p['id']))
         repo=rel.rsplit('/releases',1)[0]
-        out.append(f"""<article class="pj{' rev' if i%2 else ''}" id="{p['id']}">
+        dr=(' data-repo="%s"'%repo.rsplit('/',1)[1]) if (not p.get('priv') and p['ver']) else ''
+        out.append(f"""<article class="pj{' rev' if i%2 else ''}" id="{p['id']}"{dr}>
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">{p['k']}</span><h3>{ico}{p['n']}</h3>{tl}<p class="hl">{p['h']}</p><p>{p['d']}</p><ul class="tags">{tags}</ul>

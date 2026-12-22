@@ -70,7 +70,7 @@
     <p class="sub reveal">Relevant personal projects, open source, documented and tested. Where a release is published, you can download the ready build.</p>
   </div>
 </section>
-<article class="pj" id="aurora">
+<article class="pj" id="aurora" data-repo="aurora-launcher">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Rust · egui · Windows</span><h3><img class="pj-ico" src="/assets/img/aurora-icon.webp" alt="" width="56" height="56" loading="lazy">Aurora Launcher</h3><div class="tldr"><b>In short</b> Windows game launcher, controlled by gamepad alone.</div><p class="hl">The game launcher that feels like a console.</p><p>You turn on the PC and just press PLAY. Aurora organizes games from many consoles in a cover carousel, fully navigable by gamepad, no mouse or keyboard needed.</p><ul class="tags"><li>Rust</li><li>egui</li><li>gilrs</li><li>Windows</li></ul>
@@ -90,7 +90,7 @@
     <div class="feats reveal"><div class="feat2"><h4>From script to finished video</h4><p>AI plans in acts, writes, reviews, narrates with an expressive voice, generates one image per scene and assembles everything with ffmpeg, with large captions, chapters and an .srt file.</p></div><div class="feat2"><h4>Benchmarks and diagnoses</h4><p>Compares each channel with the biggest in the same niche, measures 20 opportunity niches and gives a 0–100 score with an action list.</p></div><div class="feat2"><h4>Minimal cost</h4><p>Prioritizes free services (Gemini, Pollinations, edge-tts and the free YouTube API quota).</p></div></div>
   </div>
 </article>
-<article class="pj" id="zephyr-pad">
+<article class="pj" id="zephyr-pad" data-repo="zephyr-pad">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Flutter · Kotlin · Android</span><h3><img class="pj-ico" src="/assets/img/zephyr-pad-icon.webp" alt="" width="56" height="56" loading="lazy">Zephyr Pad</h3><div class="tldr"><b>In short</b> Android app that turns your phone into a Bluetooth Xbox controller.</div><p class="hl">Your phone becomes an Xbox controller.</p><p>Use an Android phone as a low-latency Bluetooth gamepad. On Windows it is recognized as an Xbox (XInput) controller, with nothing to install on the PC.</p><ul class="tags"><li>Dart</li><li>Flutter</li><li>Kotlin</li><li>Bluetooth LE</li><li>MIT</li></ul>
@@ -100,7 +100,7 @@
     <div class="feats reveal"><div class="feat2"><h4>Two modes</h4><p>Windows over Bluetooth LE (HID over GATT) with the native XInput driver. Other devices over classic Bluetooth, as a generic HID gamepad.</p></div><div class="feat2"><h4>Built for thumbs</h4><p>Floating analog sticks, 8-way d-pad, pressure-sensitive analog triggers and real multitouch.</p></div><div class="feat2"><h4>Game rumble</h4><p>The game sends the Xbox rumble command and the phone vibrates. The queue never grows: only the newest state is sent.</p></div></div>
   </div>
 </article>
-<article class="pj rev" id="ultramode">
+<article class="pj rev" id="ultramode" data-repo="UltraMode">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Rust · PowerShell · Windows</span><h3>UltraMode</h3><div class="tldr"><b>In short</b> Puts Windows in max performance with 1 click, and undoes it.</div><p class="hl">One click for maximum performance.</p><p>Switches Windows to an ultra performance mode: only essentials keep running, so games and heavy apps get the most from the hardware. Another click puts everything back.</p><ul class="tags"><li>Rust</li><li>egui</li><li>PowerShell</li><li>CI</li><li>MIT</li></ul>
@@ -110,7 +110,7 @@
     <div class="feats reveal"><div class="feat2"><h4>Does the heavy lifting</h4><p>Enables the Ultimate Performance plan, stops about 40 non-essential services and closes background apps.</p></div><div class="feat2"><h4>Fully reversible</h4><p>Saves the original state first. Critical services (network, audio, video, Defender) are never touched.</p></div><div class="feat2"><h4>Before and after</h4><p>Shows a RAM, CPU, process and service comparison so you can see the gain.</p></div></div>
   </div>
 </article>
-<article class="pj" id="spacelens">
+<article class="pj" id="spacelens" data-repo="spacelens">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Rust · egui · Windows</span><h3><img class="pj-ico" src="/assets/img/spacelens-icon.webp" alt="" width="56" height="56" loading="lazy">SpaceLens</h3><div class="tldr"><b>In short</b> Disk analyzer that finds large and duplicate files.</div><p class="hl">Find out what is filling your disk.</p><p>A fast disk analyzer with a modern dark interface. In seconds it shows where the space went, what is duplicated and what nobody has opened in years.</p><ul class="tags"><li>Rust</li><li>egui</li><li>BLAKE3</li><li>E2E tests</li></ul>
@@ -120,7 +120,7 @@
     <div class="feats reveal"><div class="feat2"><h4>Parallel scan</h4><p>Scans one folder or all drives at once, using every core.</p></div><div class="feat2"><h4>Duplicates by content</h4><p>Compares size, then samples and the whole file with a BLAKE3 hash. No false positives.</p></div><div class="feat2"><h4>Safe removal</h4><p>Files go to the Recycle Bin after confirmation. Never deletes directly.</p></div></div>
   </div>
 </article>
-<article class="pj rev" id="lumora">
+<article class="pj rev" id="lumora" data-repo="lumora">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Flutter · Android</span><h3>Lumora</h3><div class="tldr"><b>In short</b> Android app that cuts screen blue light at night.</div><p class="hl">Nights that are easier on the eyes.</p><p>A simple, beautiful blue-light filter. It covers the whole screen with a warm amber tone, above any app, and follows the night on its own.</p><ul class="tags"><li>Dart</li><li>Flutter</li><li>Kotlin</li><li>Android</li></ul>
@@ -130,7 +130,7 @@
     <div class="feats reveal"><div class="feat2"><h4>Two controls</h4><p>Blue-light reduction and dimming, applied live as you drag. Ready scenes: dusk, reading and late night.</p></div><div class="feat2"><h4>Smart schedule</h4><p>Turns on and off by itself, even with the app closed or after a reboot. Strength rises and eases through the night.</p></div><div class="feat2"><h4>Quick pause</h4><p>From the notification, pause for 2 minutes for system screens that refuse touches under an overlay.</p></div></div>
   </div>
 </article>
-<article class="pj" id="sdl2xinput">
+<article class="pj" id="sdl2xinput" data-repo="sdl2xinput">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Python · SDL2 · ViGEmBus</span><h3><img class="pj-ico" src="/assets/img/sdl2xinput-icon.webp" alt="" width="56" height="56" loading="lazy">SDL2XInput</h3><div class="tldr"><b>In short</b> Makes any controller work as an Xbox 360 on Windows.</div><p class="hl">Any controller becomes an Xbox 360.</p><p>Many PC games only understand Xbox controllers. SDL2XInput reads PS4, PS5, Switch Pro and generic pads and presents them to Windows as virtual Xbox 360 controllers.</p><ul class="tags"><li>Python</li><li>SDL2</li><li>ViGEmBus</li><li>HidHide</li></ul>
@@ -140,11 +140,11 @@
     <div class="feats reveal"><div class="feat2"><h4>Several at once</h4><p>Each controller gets its own virtual Xbox 360, with a connect/disconnect button.</p></div><div class="feat2"><h4>Hides the original</h4><p>With HidHide, the game sees only the virtual pad, with no duplicate inputs.</p></div><div class="feat2"><h4>Auto-reconnect</h4><p>Remembers controllers you used and reconnects on plug-in. Installs ViGEmBus if missing.</p></div></div>
   </div>
 </article>
-<article class="pj rev" id="smart-tv-remote">
+<article class="pj rev" id="smart-tv-remote" data-repo="smart-tv-remote">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Flutter · Android · Wi-Fi e infravermelho</span><h3><img class="pj-ico" src="/assets/img/smart-tv-remote-icon.webp" alt="" width="56" height="56" loading="lazy">TV Remote</h3><div class="tldr"><b>In short</b> Android app that controls the TV over Wi-Fi or infrared.</div><p class="hl">Universal remote for Smart TVs.</p><p>Controls the TV over Wi-Fi (Samsung, LG, Roku and Sony) or through the phone infrared (Samsung and LG), even without a network. Reconnects on its own when you return to the app.</p><ul class="tags"><li>Dart</li><li>Flutter</li><li>Kotlin</li><li>Infrared</li><li>Wi-Fi</li></ul>
-        <div class="dl"><a class="pill" href="https://github.com/josiasmartins/smart-tv-remote" target="_blank" rel="noopener">View on GitHub</a></div></div>
+        <div class="dl"><a class="pill" href="https://github.com/josiasmartins/smart-tv-remote/releases/latest" target="_blank" rel="noopener">Download APK</a><a class="lnk" href="https://github.com/josiasmartins/smart-tv-remote" target="_blank" rel="noopener">GitHub</a></div><small class="ver">Latest release: <b>v1.0.0</b> · smart-tv-remote-1.0.0.apk</small></div>
       <div class="pj-vis reveal"><div class="gal"><div class="shot"><img src="/assets/shots/smart-tv-remote-1.webp" alt="TV Remote" loading="lazy"></div><div class="shot"><img src="/assets/shots/smart-tv-remote-2.webp" alt="TV Remote" loading="lazy"></div><div class="shot"><img src="/assets/shots/smart-tv-remote-3.webp" alt="TV Remote" loading="lazy"></div></div></div>
     </div>
     <div class="feats reveal"><div class="feat2"><h4>Wi-Fi or infrared</h4><p>Uses the phone IR blaster when there is no network, and Wi-Fi when there is, with more features.</p></div><div class="feat2"><h4>Shortcuts and voice</h4><p>Opens YouTube, Netflix and Crunchyroll, types by voice and has a number pad. Hold arrows, volume and channel to repeat.</p></div><div class="feat2"><h4>Auto-reconnect</h4><p>Remembers the TV authorization and reconnects when Wi-Fi drops or the TV turns on.</p></div></div>

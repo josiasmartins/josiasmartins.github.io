@@ -42,3 +42,18 @@
       .then(function(){clearTimeout(tm);btn.disabled=false;btn.textContent=label});
   });
 })();
+
+(function(){
+  // Atualiza a versao mostrada em cada projeto com a release mais recente do GitHub (cache de 1 h).
+  var arts=document.querySelectorAll('article.pj[data-repo]');if(!arts.length||!window.fetch)return;
+  var apply=function(a,tag){var b=a.querySelector('.ver b');if(b&&tag)b.textContent=tag};
+  arts.forEach(function(a){
+    var repo=a.getAttribute('data-repo'),key='rel:'+repo,now=Date.now(),c=null;
+    try{c=JSON.parse(localStorage.getItem(key)||'null')}catch(e){}
+    if(c&&now-c.t<3600000){apply(a,c.tag);return}
+    fetch('https://api.github.com/repos/josiasmartins/'+repo+'/releases/latest',{headers:{Accept:'application/vnd.github+json'}})
+      .then(function(r){return r.ok?r.json():null})
+      .then(function(j){if(!j||!j.tag_name)return;apply(a,j.tag_name);try{localStorage.setItem(key,JSON.stringify({t:now,tag:j.tag_name}))}catch(e){}})
+      .catch(function(){});
+  });
+})();

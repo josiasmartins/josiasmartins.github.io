@@ -70,7 +70,7 @@
     <p class="sub reveal">Projetos pessoais relevantes, em código aberto, com documentação e testes. Onde há release publicada, você baixa a versão pronta.</p>
   </div>
 </section>
-<article class="pj" id="aurora">
+<article class="pj" id="aurora" data-repo="aurora-launcher">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Rust · egui · Windows</span><h3><img class="pj-ico" src="/assets/img/aurora-icon.webp" alt="" width="56" height="56" loading="lazy">Aurora Launcher</h3><div class="tldr"><b>Em resumo</b> Launcher de jogos para Windows, controlado só pelo gamepad.</div><p class="hl">O launcher de jogos que parece um console.</p><p>Você liga o computador e só aperta JOGAR. O Aurora organiza seus jogos de vários consoles em um carrossel de capas, navegável 100% pelo controle, sem mouse e sem teclado.</p><ul class="tags"><li>Rust</li><li>egui</li><li>gilrs</li><li>Windows</li></ul>
@@ -90,7 +90,7 @@
     <div class="feats reveal"><div class="feat2"><h4>Do roteiro ao vídeo pronto</h4><p>A IA planeja em atos, escreve, revisa, narra com voz expressiva, gera uma imagem por cena e monta tudo com ffmpeg, com legendas grandes, capítulos e arquivo .srt.</p></div><div class="feat2"><h4>Compara e diagnostica</h4><p>Compara cada canal com os maiores do mesmo nicho, mede 20 nichos de oportunidade e dá nota de 0 a 100 com lista de melhorias.</p></div><div class="feat2"><h4>Custo mínimo</h4><p>Prioriza serviços gratuitos (Gemini, Pollinations, edge-tts e a cota gratuita da API do YouTube).</p></div></div>
   </div>
 </article>
-<article class="pj" id="zephyr-pad">
+<article class="pj" id="zephyr-pad" data-repo="zephyr-pad">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Flutter · Kotlin · Android</span><h3><img class="pj-ico" src="/assets/img/zephyr-pad-icon.webp" alt="" width="56" height="56" loading="lazy">Zephyr Pad</h3><div class="tldr"><b>Em resumo</b> App Android que transforma o celular em controle Xbox via Bluetooth.</div><p class="hl">Seu celular vira um controle Xbox.</p><p>Use o celular Android como controle Bluetooth de baixa latência. No Windows ele é reconhecido como um controle Xbox (XInput), sem instalar nada no PC.</p><ul class="tags"><li>Dart</li><li>Flutter</li><li>Kotlin</li><li>Bluetooth LE</li><li>MIT</li></ul>
@@ -100,7 +100,7 @@
     <div class="feats reveal"><div class="feat2"><h4>Dois modos</h4><p>Windows via Bluetooth LE (HID sobre GATT), com driver XInput nativo. Outros aparelhos via Bluetooth clássico, como gamepad HID genérico.</p></div><div class="feat2"><h4>Feito para os polegares</h4><p>Analógicos flutuantes, direcional de 8 direções, gatilhos analógicos sensíveis à pressão e multitoque real.</p></div><div class="feat2"><h4>Vibração dos jogos</h4><p>O jogo manda o comando de vibração do Xbox e o celular vibra. A fila nunca cresce: só o estado mais novo é enviado.</p></div></div>
   </div>
 </article>
-<article class="pj rev" id="ultramode">
+<article class="pj rev" id="ultramode" data-repo="UltraMode">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Rust · PowerShell · Windows</span><h3>UltraMode</h3><div class="tldr"><b>Em resumo</b> Programa que deixa o Windows no máximo desempenho com 1 clique, e desfaz.</div><p class="hl">Um clique para o desempenho máximo.</p><p>Liga um modo de ultra desempenho no Windows: só o essencial fica rodando, para jogos e programas pesados aproveitarem o hardware. Outro clique devolve tudo como estava.</p><ul class="tags"><li>Rust</li><li>egui</li><li>PowerShell</li><li>CI</li><li>MIT</li></ul>
@@ -110,7 +110,7 @@
     <div class="feats reveal"><div class="feat2"><h4>Faz o trabalho pesado</h4><p>Ativa o plano Ultimate Performance, desliga cerca de 40 serviços não essenciais e fecha apps em segundo plano.</p></div><div class="feat2"><h4>100% reversível</h4><p>Antes de mexer, salva o estado original. Serviços críticos (rede, áudio, vídeo, Defender) nunca são tocados.</p></div><div class="feat2"><h4>Antes e depois</h4><p>Mostra a comparação de RAM, CPU, processos e serviços, para você ver o ganho.</p></div></div>
   </div>
 </article>
-<article class="pj" id="spacelens">
+<article class="pj" id="spacelens" data-repo="spacelens">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Rust · egui · Windows</span><h3><img class="pj-ico" src="/assets/img/spacelens-icon.webp" alt="" width="56" height="56" loading="lazy">SpaceLens</h3><div class="tldr"><b>Em resumo</b> Analisador de disco que acha arquivos grandes e duplicados.</div><p class="hl">Descubra o que está lotando seu disco.</p><p>Um analisador de disco rápido, com interface escura e moderna. Em segundos mostra onde está o espaço, o que está duplicado e o que ninguém abre há anos.</p><ul class="tags"><li>Rust</li><li>egui</li><li>BLAKE3</li><li>Testes E2E</li></ul>
@@ -120,7 +120,7 @@
     <div class="feats reveal"><div class="feat2"><h4>Varredura paralela</h4><p>Escaneia uma pasta ou todos os discos de uma vez, usando todos os núcleos.</p></div><div class="feat2"><h4>Duplicados por conteúdo</h4><p>Compara tamanho, depois amostras e o arquivo inteiro com hash BLAKE3. Nada de falso positivo.</p></div><div class="feat2"><h4>Remoção segura</h4><p>Arquivos vão para a Lixeira, com confirmação. Nunca apaga direto.</p></div></div>
   </div>
 </article>
-<article class="pj rev" id="lumora">
+<article class="pj rev" id="lumora" data-repo="lumora">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Flutter · Android</span><h3>Lumora</h3><div class="tldr"><b>Em resumo</b> App Android que reduz a luz azul da tela à noite.</div><p class="hl">Noites mais confortáveis para os olhos.</p><p>Um filtro de luz azul simples e bonito. Cobre a tela inteira com um tom âmbar, acima de qualquer app, e acompanha a noite sozinho.</p><ul class="tags"><li>Dart</li><li>Flutter</li><li>Kotlin</li><li>Android</li></ul>
@@ -130,7 +130,7 @@
     <div class="feats reveal"><div class="feat2"><h4>Dois controles</h4><p>Redução de luz azul e escurecimento, com ajuste ao vivo enquanto você arrasta. Cenas prontas: entardecer, leitura e madrugada.</p></div><div class="feat2"><h4>Agenda inteligente</h4><p>Liga e desliga sozinho, mesmo com o app fechado ou após reiniciar. A intensidade sobe e desce ao longo da noite.</p></div><div class="feat2"><h4>Pausa rápida</h4><p>Pelo notificação, pausa por 2 minutos para telas do sistema que não aceitam toque com overlay.</p></div></div>
   </div>
 </article>
-<article class="pj" id="sdl2xinput">
+<article class="pj" id="sdl2xinput" data-repo="sdl2xinput">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Python · SDL2 · ViGEmBus</span><h3><img class="pj-ico" src="/assets/img/sdl2xinput-icon.webp" alt="" width="56" height="56" loading="lazy">SDL2XInput</h3><div class="tldr"><b>Em resumo</b> Faz qualquer controle funcionar como Xbox 360 no Windows.</div><p class="hl">Qualquer controle vira um Xbox 360.</p><p>Muitos jogos de PC só entendem controle Xbox. O SDL2XInput lê controles PS4, PS5, Switch Pro e genéricos e os apresenta ao Windows como controles Xbox 360 virtuais.</p><ul class="tags"><li>Python</li><li>SDL2</li><li>ViGEmBus</li><li>HidHide</li></ul>
@@ -140,11 +140,11 @@
     <div class="feats reveal"><div class="feat2"><h4>Vários ao mesmo tempo</h4><p>Cada controle ganha seu próprio Xbox 360 virtual, com botão de conectar e desconectar.</p></div><div class="feat2"><h4>Esconde o original</h4><p>Com HidHide, o jogo vê só o controle virtual, sem entradas duplicadas.</p></div><div class="feat2"><h4>Reconecta sozinho</h4><p>Lembra dos controles usados e reconecta ao plugar. Instala o ViGEmBus se faltar.</p></div></div>
   </div>
 </article>
-<article class="pj rev" id="smart-tv-remote">
+<article class="pj rev" id="smart-tv-remote" data-repo="smart-tv-remote">
   <div class="w">
     <div class="pj-grid">
       <div class="pj-txt reveal"><span class="k">Flutter · Android · Wi-Fi e infravermelho</span><h3><img class="pj-ico" src="/assets/img/smart-tv-remote-icon.webp" alt="" width="56" height="56" loading="lazy">Controle TV</h3><div class="tldr"><b>Em resumo</b> App Android que controla a TV pelo Wi-Fi ou pelo infravermelho.</div><p class="hl">Controle remoto universal para Smart TVs.</p><p>Controla a TV pelo Wi-Fi (Samsung, LG, Roku e Sony) ou pelo infravermelho do celular (Samsung e LG), mesmo sem rede. Reconecta sozinho quando você volta ao app.</p><ul class="tags"><li>Dart</li><li>Flutter</li><li>Kotlin</li><li>Infravermelho</li><li>Wi-Fi</li></ul>
-        <div class="dl"><a class="pill" href="https://github.com/josiasmartins/smart-tv-remote" target="_blank" rel="noopener">Ver no GitHub</a></div></div>
+        <div class="dl"><a class="pill" href="https://github.com/josiasmartins/smart-tv-remote/releases/latest" target="_blank" rel="noopener">Baixar APK</a><a class="lnk" href="https://github.com/josiasmartins/smart-tv-remote" target="_blank" rel="noopener">GitHub</a></div><small class="ver">Última versão: <b>v1.0.0</b> · smart-tv-remote-1.0.0.apk</small></div>
       <div class="pj-vis reveal"><div class="gal"><div class="shot"><img src="/assets/shots/smart-tv-remote-1.webp" alt="Controle TV" loading="lazy"></div><div class="shot"><img src="/assets/shots/smart-tv-remote-2.webp" alt="Controle TV" loading="lazy"></div><div class="shot"><img src="/assets/shots/smart-tv-remote-3.webp" alt="Controle TV" loading="lazy"></div></div></div>
     </div>
     <div class="feats reveal"><div class="feat2"><h4>Wi-Fi ou infravermelho</h4><p>Usa o emissor IR do celular quando não há rede, e Wi-Fi quando há, com mais recursos.</p></div><div class="feat2"><h4>Atalhos e voz</h4><p>Abre YouTube, Netflix e Crunchyroll, digita por voz e tem teclado numérico. Segure setas, volume e canal para repetir.</p></div><div class="feat2"><h4>Reconexão automática</h4><p>Guarda a autorização da TV e reconecta quando o Wi-Fi cai ou a TV liga.</p></div></div>
