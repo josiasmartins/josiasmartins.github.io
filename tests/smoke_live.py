@@ -37,8 +37,7 @@ def checa(nome, ok, detalhe=""):
 
 
 def main():
-    s, b = req(BASE + "/saude")
-    checa("API /saude responde ok", s == 200 and '"ok"' in b, (s, b))
+    # /saude nao e publico (o nginx so encaminha /contato para a API); a API e conferida pelos testes de /contato abaixo.
     for caminho in ("/portfolio/", "/portfolio/en/", "/portfolio/curriculo.html", "/portfolio/en/resume.html",
                     "/portfolio/sitemap.xml", "/portfolio/assets/og.png", "/portfolio/assets/site.js"):
         s, _ = req(BASE + caminho)
