@@ -9,8 +9,8 @@ L={
 'pt':dict(
  lang='pt-BR',path='/',other='/en/',other_lbl='EN',other_aria='Switch to English',locale='pt_BR',
  resume='/curriculo.html',
- title='Josias Martins — Senior Full Stack Developer e Engenheiro de IA | Angular, Java, Cloud, IA',
- desc='Josias Martins Caitano, Senior Full Stack Developer e Engenheiro de IA (Deep Learning, Python), no Bradesco. Front-end (Angular), back-end (Java/Spring, Camel), cloud (Azure, AWS), Rust e Flutter. Projetos, experiência, certificações e currículo PT/EN.',
+ title='Josias Martins | Senior Full Stack Developer e Engenheiro de IA',
+ desc='Senior Full Stack Developer e Engenheiro de IA. Java, Angular, Cloud (Azure, AWS), Rust e Flutter. Projetos reais, releases e currículo PT/EN.',
  ogdesc='Front-end, back-end, cloud, Rust e Flutter. Do portal bancário ao launcher de jogos.',
  job='Senior Full Stack Developer e Engenheiro de IA',
  skip='Pular para o conteúdo',
@@ -54,8 +54,8 @@ L={
 'en':dict(
  lang='en',path='/en/',other='/',other_lbl='PT',other_aria='Mudar para português',locale='en_US',
  resume='/en/resume.html',
- title='Josias Martins — Senior Full Stack Developer and AI Engineer | Angular, Java, Cloud, AI',
- desc='Josias Martins Caitano, Senior Full Stack Developer and AI Engineer (Deep Learning, Python), at Bradesco. Front-end (Angular), back-end (Java/Spring, Camel), cloud (Azure, AWS), Rust and Flutter. Projects, experience, certifications and resume EN/PT.',
+ title='Josias Martins | Senior Full Stack Developer and AI Engineer',
+ desc='Senior Full Stack Developer and AI Engineer. Java, Angular, Cloud (Azure, AWS), Rust and Flutter. Real projects, releases and resume EN/PT.',
  ogdesc='Front-end, back-end, cloud, Rust and Flutter. From banking portals to a game launcher.',
  job='Senior Full Stack Developer and AI Engineer',
  skip='Skip to content',
